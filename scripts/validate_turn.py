@@ -87,7 +87,7 @@ def has_rows(con, refkey: str, source: str) -> bool:
 def validate(path: Path, con) -> tuple[list[str], list[str]]:
     errs, warns = [], []
     c = json.loads(path.read_text(encoding="utf-8"))
-    rk = c["refKey"]
+    rk = c.get("refKeys") or c["refKey"]   # refKeys: every span of a split Gospel (Matt 6:1-6, 16-21)
     for i, d in enumerate(c["doors"]):
         for w in d["witnesses"]:
             e = check_witness(con, rk, w)

@@ -102,14 +102,15 @@ def occasion_date(stem: str, ey: int) -> date | None:
         return sunday_on_or_before(ash - timedelta(days=1))
     m = re.match(r"(first|second|third|fourth|fifth|sixth|seventh)-sunday-after-the-epiphany", stem)
     if m:
-        return baptism + timedelta(days=7 * ordinal(m.group(1)))
+        # Baptism of the Lord IS the first Sunday after the Epiphany, so the second is +7.
+        return baptism + timedelta(days=7 * (ordinal(m.group(1)) - 1))
 
     # --- Lent / Holy Week / Triduum ---
     if stem == "ash-wednesday":
         return ash
     m = re.match(r"(first|second|third|fourth|fifth)-sunday-in-lent", stem)
     if m:
-        return e - timedelta(days=7 * (6 - ordinal(m.group(1))))  # Lent1 = E-42 .. Lent5 = E-14
+        return e - timedelta(days=7 * (7 - ordinal(m.group(1))))  # Lent1 = E-42 .. Lent5 = E-14
     if stem in ("liturgy-of-the-palms", "liturgy-of-the-passion"):
         return palm
     if stem == "monday-of-holy-week":

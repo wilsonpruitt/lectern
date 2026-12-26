@@ -1,0 +1,150 @@
+{
+ "_note": "The Turn — reduction to a claim. The DOORS are attested reading-traditions surfaced from the retrieved reception store (~/reception-corpus), NOT authored from recall; every witness `reading` is the source's own words, lightly trimmed (editorial source-markers dropped; '...' marks an omission). The editorial framing (trap/hinge/gravity/synthesis/claim/say/do/subtract) is AI-drafted and pending Wilson's curation. [Authored 2026-12-26, Opus, Phase 4b brief, single track. Each excerpt was machine-checked as a verbatim substring of its reception row, on the passage its door is about. Reception row ids used: 68595, 68599, 107814, 107818, 111918, 111920, 111922, 132234, 132235, 132238. The Liturgy of the Palms has no first reading; Psalm 118 fills the `firstReading` slot so that its attested doors have a home. The lectionary allows John 12:12-16 in place of Mark 11; the card follows Mark. Wesley has one note on Mark 11:1-11, on the geography of Bethphage; it supports no door, so the validator's missing-Wesley WARN is expected.]",
+ "occasion": "liturgy-of-the-palms-b",
+ "pericope": "Mark 11:1-11",
+ "refKey": "Mark.11.1-Mark.11.11",
+ "trap": "A parade, with children. The branches are charming, the hymn is loud, and the preacher warns that the same crowd will be shouting 'Crucify' by Friday, which Mark does not say. Everyone leaves feeling faintly accused and still holding a palm.",
+ "hinge": "Most of the reading is about borrowing a colt. Then come the shouting and the cloaks, and Jesus goes into the temple, looks round at everything, and leaves, because it is late. Mark builds up to an arrival and then nothing happens. The king has come to his city, and he goes back to Bethany for the night.",
+ "doors": [
+  {
+   "landing": "Hosanna",
+   "claim": "It is a prayer before it is a cheer: save us, now. The people waving branches are asking for rescue, and those who walked ahead of Jesus and those who came behind him are asking in the same words.",
+   "witnesses": [
+    {
+     "author": "Catena — intertextual",
+     "tradition": "intertext",
+     "work": "Catena",
+     "mode": "text",
+     "reading": "The crowd's cry 'Hosanna! Blessed is he who comes in the name of the Lord!' formally cites the Hallel pilgrimage acclamation, where 'Hosanna' (hoshia-na, 'save now') is Ps 118:25 and the blessing is 118:26. (Quotation of Psalm 118:25–26)"
+    },
+    {
+     "author": "Glossa ordinaria",
+     "tradition": "medieval",
+     "work": "Glossa ordinaria (Migne)",
+     "mode": "text",
+     "reading": "all who are or have been faithful believed and believe in Christ, both they who go before and they who follow cry hosanna: which in Latin is rendered, Save us"
+    }
+   ],
+   "say": "We sing it as though it meant 'hooray.' It means 'help.' You can wave a branch and mean both.",
+   "do": "Have them take the palm home and put it where they pay the bills or take the pills. When they pass it this week they say one word, 'Hosanna,' and mean: save us."
+  },
+  {
+   "landing": "Humble, and riding on a colt",
+   "claim": "He arranges it himself. He chooses the animal, borrows it, and rides in as the king Zechariah promised, who comes lowly and brings peace. He is claiming the throne and he is redefining it.",
+   "witnesses": [
+    {
+     "author": "Catena — intertextual",
+     "tradition": "intertext",
+     "work": "Catena",
+     "mode": "text",
+     "reading": "The deliberate procurement and riding of a young donkey into Jerusalem evokes Zechariah's humble king who comes 'lowly and riding on a donkey, on a colt the foal of a donkey.' (Allusion of Zechariah 9:9)"
+    },
+    {
+     "author": "Glossa ordinaria",
+     "tradition": "medieval",
+     "work": "Glossa ordinaria (Migne)",
+     "mode": "text",
+     "reading": "And he sat. He began to reign, that sin might not reign in mortal or in wanton flesh: but justice and peace and joy in the Holy Ghost."
+    }
+   ],
+   "say": "Pilate would have come up for the feast as well, with cavalry. Jesus sends two friends to borrow a donkey, and promises to give it back.",
+   "do": "Ask them to go without one display of strength this week: the last word, the sharp reply, the horn. When they have let it go, they tell him so."
+  },
+  {
+   "landing": "He looked around at everything",
+   "claim": "The procession ends in silence. The Lord comes to his temple in the evening, takes it all in, and says nothing. He knows what he is going to do, and he will do it by daylight.",
+   "witnesses": [
+    {
+     "author": "Glossa ordinaria",
+     "tradition": "medieval",
+     "work": "Glossa ordinaria (Migne)",
+     "mode": "text",
+     "reading": "Now, the passion drawing near, he wills to be in the place appointed for the passion"
+    },
+    {
+     "author": "Glossa ordinaria",
+     "tradition": "medieval",
+     "work": "Glossa ordinaria (Migne)",
+     "mode": "text",
+     "reading": "He gave us an example, that wheresoever we should come, we should first turn aside to the house of prayer"
+    }
+   ],
+   "say": "The crowd has gone home. He stands in the temple and looks at everything. He is looking at it still, and he looks at us.",
+   "do": "Leave three minutes of silence before the blessing. Ask them to let Jesus look round at everything in them, and not to explain any of it."
+  }
+ ],
+ "tracks": {
+  "single": {
+   "firstReading": {
+    "ref": "Psalm 118:1-2, 19-29",
+    "refKey": "Ps.118.1-Ps.118.2",
+    "refKeys": [
+     "Ps.118.1-Ps.118.2",
+     "Ps.118.19-Ps.118.29"
+    ],
+    "doors": [
+     {
+      "landing": "The stone the builders rejected",
+      "claim": "The experts looked at the stone and set it aside, and God built on it. The psalm the crowd is singing already knows what this week is going to hold.",
+      "witnesses": [
+       {
+        "author": "John Wesley",
+        "tradition": "wesleyan",
+        "work": "Explanatory Notes",
+        "mode": "text",
+        "reading": "The commonwealth of Israel and the church of God are here and elsewhere compared to a building, wherein, as the people are the stones, so the princes and rulers are the builders. And as these master-builders rejected David, so their successors rejected Christ. Head stone - The chief stone in the whole building, by which the several parts of the building are upheld and firmly united together."
+       },
+       {
+        "author": "Glossa ordinaria",
+        "tradition": "medieval",
+        "work": "Glossa ordinaria (Migne)",
+        "mode": "text",
+        "reading": "Save, from the ruin of the world."
+       }
+      ],
+      "say": "They are singing Psalm 118 in the street, and the rejected stone is only a few verses back from the Hosanna. The song knows more than the singers.",
+      "do": "Ask them to think of someone who has been set aside, at work, at school or in their own family, and to seek that person's advice on something real."
+     },
+     {
+      "landing": "Open to me the gates",
+      "claim": "Someone stands outside the gates of righteousness and asks to be let in, so that he may give thanks. Christ goes through that gate first, and he leaves it open.",
+      "witnesses": [
+       {
+        "author": "John Wesley",
+        "tradition": "wesleyan",
+        "work": "Explanatory Notes",
+        "mode": "text",
+        "reading": "The righteous — As David was a type of Christ and the temple of heaven, so this place hath a farther prospect than David, and relates to Christ's ascending into heaven, and opening the gates of that blessed temple, both for himself and for all believers."
+       },
+       {
+        "author": "Glossa ordinaria",
+        "tradition": "medieval",
+        "work": "Glossa ordinaria (Migne)",
+        "mode": "text",
+        "reading": "All these gates lead to one, which is Christ, through whom the just enter into heaven"
+       },
+       {
+        "author": "John Wesley",
+        "tradition": "wesleyan",
+        "work": "Explanatory Notes",
+        "mode": "text",
+        "reading": "We pray that God would bless his person and government."
+       }
+      ],
+      "say": "He came in at the city gate on Sunday, and he was taken out by one on Friday. Between the two he opened a gate that has not been shut since.",
+      "do": "Have them come to one service this week that they have never been to, Thursday, Friday or the Vigil, and bring somebody through the door with them."
+     }
+    ]
+   },
+   "gravity": "The pilgrims' psalm asks for the gates to be opened, blesses the one who comes in the name of the Lord, and remembers a stone that the builders threw out (Psalm 118). Jesus sends for a colt that nobody has ever ridden. People put their own coats in the road and shout the psalm at him. He goes into the temple, looks at everything, and leaves. The nerve: they are asking to be saved, and he has come to do it, and it is going to happen in a way that nobody in the procession would have chosen.",
+   "synthesis": {
+    "convergence": "There are only two readings, and one of them is being sung inside the other. The psalm cries 'Save us, we beseech you, O LORD,' and blesses the one who comes (Psalm 118). The crowd cries it at Jesus as he rides in (Mark 11). The song for a king returning in victory is sung to a king on his way to be rejected.",
+    "claim": "Jesus comes as the king we asked for in 'Hosanna,' and he will save us as the stone the builders rejected.",
+    "here": "Many of these people will not be back until Easter. If the Passion is not going to be read today, they need to hear at least once that the gate he rides through leads to a cross. If it is going to be read, keep this short and let the palms fall quiet on their own."
+   }
+  }
+ },
+ "subtract": "The cry, the colt, and the look are three doors. A congregation in high spirits can bear the cry. A proud one needs the colt. A busy one needs to be looked at. On a morning with a procession in it there is time for one.",
+ "source": "Retrieved from ~/reception-corpus: Catena; Explanatory Notes; Glossa ordinaria (Migne). Attested, not authored.",
+ "status": "draft"
+}
